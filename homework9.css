@@ -1,0 +1,99 @@
+body,html{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  background-color: rgb(215, 211, 218);
+    /* font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; */
+}
+header{
+    margin-top: -21px;
+    height: 70px;
+    width: 100%;
+    background-color: white;
+    text-align: center;
+   line-height: 70px;
+    
+}
+h1{
+  
+    color: rgb(6, 6, 173);
+
+}
+/* ================ */
+.one{
+    padding: 10px;
+    height: 260px;
+    width: 800px;
+    background-color: white;
+    left: 270px;
+    position: absolute;
+    top: 100px;
+}
+
+.two{
+    padding: 10px;
+    height: 260px;
+    width: 800px;
+    background-color: white;
+    left: 270px;
+    position: absolute;
+    top: 400px;
+}
+.three{
+    padding: 10px;
+    height: 260px;
+    width: 800px;
+    background-color: white;
+    left: 270px;
+    position: absolute;
+    top: 700px;
+}
+.four{
+    padding: 10px;
+    height: 260px;
+    width: 800px;
+    background-color: white;
+    left: 270px;
+    position: absolute;
+    top: 1000px;
+}
+  .five { padding: 10px;
+    height: 260px;
+    width: 800px;
+    background-color: white;
+    left: 270px;
+    position: absolute;
+    top: 700px;
+}
+
+
+.end{
+   
+     height: 100px; 
+    position: relative;
+    top: 1250px;
+    font-size: large;
+    text-align: center;
+    color: rgb(69, 69, 71);
+}
+
+
+
+/* ============================ */
+ h2{
+position:relative;
+top:-13px;
+left: 10px;
+}
+ .date{
+    position: relative;
+    top: -21px;
+    left: 10px;
+   font-size: 15px;
+    color: rgb(6, 85, 85);
+}
+.box{
+ padding-top:15px;
+ position: relative;
+ 
+} 
